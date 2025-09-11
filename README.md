@@ -3,5 +3,5 @@
 -  ⌛I strictly follow punctuality and emphasize on time manegement.
 -  💪Presence of mind, clarity along with assessing the current situation are one of my key strengths.
 -  👨‍💻'Create, Analyse, Improve' is my Motto and I have been follwing it since my Computer Science journey has started.
--  💡Have a good knowledge of C++ Programming language and currently learning Python Progamming Knowledge. 
+-  💡Have a good knowledge of C & C++ Programming language and am currently learning Python & Java. 
 -  🙌Looking forward to create and collaborate with this huge community of experienced developers and coders. 
