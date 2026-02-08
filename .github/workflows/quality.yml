@@ -1,0 +1,27 @@
+name: quality-pipeline
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  flutter-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - run: flutter pub get
+      - run: flutter test
+
+  native-tool-hooks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: LDRA placeholder
+        run: |
+          echo "Install LDRA in a self-hosted runner, then call scripts/run_ldra.sh"
+      - name: VectorCAST placeholder
+        run: |
+          echo "Install VectorCAST in a self-hosted runner, then call scripts/run_vectorcast.sh"
